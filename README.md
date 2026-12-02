@@ -1,3 +1,9 @@
+# DEPRECATED
+
+This project is now deprecated and will no longer be maintained.
+
+---
+
 # `eslint-config-protect-me-from-my-stupidity`
 
 [![Available from NPM](https://img.shields.io/npm/v/eslint-config-protect-me-from-my-stupidity.svg?maxAge=900)](https://www.npmjs.com/package/eslint-config-protect-me-from-my-stupidity)
